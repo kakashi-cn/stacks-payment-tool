@@ -1,0 +1,4 @@
+[project]
+name = "payment-tool"
+description = "Simple payment tracker on Bitcoin via Stacks"
+authors = ["The R💎ugh"]

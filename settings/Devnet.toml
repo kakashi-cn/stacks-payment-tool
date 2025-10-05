@@ -1,0 +1,5 @@
+[node]
+name = "devnet"
+rpc_port = 20443
+p2p_port = 20444
+miner = true
